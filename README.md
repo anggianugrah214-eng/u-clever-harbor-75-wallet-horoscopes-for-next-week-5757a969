@@ -8,7 +8,7 @@ One line, at most 20 words: next week's horoscope for a crypto wallet, judged by
 
 ## The entry
 
-> Next week, your wallet's stars align: the coin you sold moons, the one you kept starts a podcast on patience.
+> Next week, your wallet's stars align: the coin you sold moons, the one you kept files for emotional support.
 
 ## Run it
 

@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Next week, your wallet's stars align: the coin you sold moons, the one you kept starts a podcast on patience.";
+  "Next week, your wallet's stars align: the coin you sold moons, the one you kept files for emotional support.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
